@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+/* ============================================================
+   CAPRERA PIZZA — design tokens
+   Warm, artisanal, wood-fired. Paper + oven-charcoal, terracotta
+   ember as the single hero accent, basil & wheat as rare details.
+   ============================================================ */
+@theme {
+  /* Surfaces */
+  --color-cream: #f4ead6;
+  --color-cream-soft: #faf3e6;
+  --color-paper: #f9f1e2;
+  --color-carbone: #17100b; /* warm near-black, the inside of the oven */
+  --color-carbone-soft: #231913;
+
+  /* Accents */
+  --color-ember: #d7541d; /* fire + tomate cuite — primary accent */
+  --color-ember-deep: #b23c12;
+  --color-tomato: #bf3225;
+  --color-basil: #3d5a34; /* used sparingly */
+  --color-wheat: #c89a44; /* fine gold detail lines */
+
+  /* Ink on paper */
+  --color-ink: #241a12;
+  --color-muted: #6f5c48;
+  --color-hairline: #d8c6a6;
+
+  /* Ink on dark */
+  --color-cream-muted: #c9b79c;
+  --color-hairline-dark: #3a2c20;
+
+  /* Type */
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-instrument);
+
+  /* Motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-ember);
+  color: var(--color-cream-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ember);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Respect users who prefer less motion — kill smooth scroll + transitions */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Display type ---------- */
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+  line-height: 0.98;
+}
+
+.eyebrow {
+  font-family: var(--font-sans), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-weight: 600;
+  font-size: 0.72rem;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+.text-pretty {
+  text-wrap: pretty;
+}
+
+/* ---------- Grain overlay (very subtle warmth) ---------- */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.4;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Reveal on scroll ----------
+   A <noscript> override (in the document) forces these visible when JS is off,
+   so the page never depends on the observer to reveal its content. */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.9s var(--ease-out-soft),
+    transform 0.9s var(--ease-out-soft);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---------- Menu price leader (dotted line between name & price) ---------- */
+.leader {
+  flex: 1;
+  margin: 0 0.6rem 0.28rem 0.6rem;
+  border-bottom: 1.5px dotted var(--color-hairline);
+  min-width: 1.5rem;
+}
+
+/* ---------- Utility: thin gold rule ---------- */
+.rule-gold {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-wheat) 12%,
+    var(--color-wheat) 88%,
+    transparent
+  );
+  opacity: 0.55;
+}
+
+/* ---------- Marquee (engagements) ---------- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  animation: marquee 42s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* ---------- Soft ember glow (hero / dark sections) ---------- */
+.ember-glow {
+  background:
+    radial-gradient(60% 55% at 72% 18%, rgba(215, 84, 29, 0.28), transparent 60%),
+    radial-gradient(45% 45% at 15% 85%, rgba(191, 50, 37, 0.18), transparent 60%);
+}

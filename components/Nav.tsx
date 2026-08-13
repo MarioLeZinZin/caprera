@@ -34,7 +34,7 @@ export function Nav() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
         scrolled
-          ? "border-b border-hairline/60 bg-cream/90 backdrop-blur-md"
+          ? "border-b border-hairline-dark/70 bg-carbone/90 backdrop-blur-md"
           : "border-b border-transparent"
       }`}
     >
@@ -44,7 +44,7 @@ export function Nav() {
           href="#top"
           onClick={() => setOpen(false)}
           className={`font-display text-xl font-semibold tracking-tight transition-colors ${
-            onDark ? "text-cream" : "text-ink"
+            onDark ? "text-cream" : "text-cream"
           }`}
           aria-label="Caprera Pizza — accueil"
         >
@@ -58,7 +58,7 @@ export function Nav() {
               key={l.href}
               href={l.href}
               className={`group relative text-sm font-medium transition-colors ${
-                onDark ? "text-cream/85 hover:text-cream" : "text-ink/75 hover:text-ink"
+                onDark ? "text-cream/85 hover:text-cream" : "text-cream/70 hover:text-cream"
               }`}
             >
               {l.label}
@@ -67,7 +67,7 @@ export function Nav() {
           ))}
           <a
             href={`tel:${site.phone.orderTel}`}
-            className="inline-flex items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-cream-soft shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
+            className="inline-flex items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-carbone shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
           >
             <PhoneIcon className="h-4 w-4" />
             Commander
@@ -78,7 +78,7 @@ export function Nav() {
         <div className="flex items-center gap-2 md:hidden">
           <a
             href={`tel:${site.phone.orderTel}`}
-            className="inline-flex items-center gap-1.5 rounded-full bg-ember px-4 py-2 text-sm font-semibold text-cream-soft"
+            className="inline-flex items-center gap-1.5 rounded-full bg-ember px-4 py-2 text-sm font-semibold text-carbone"
           >
             <PhoneIcon className="h-4 w-4" />
             Commander
@@ -89,7 +89,7 @@ export function Nav() {
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={open}
             className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors ${
-              onDark ? "text-cream" : "text-ink"
+              onDark ? "text-cream" : "text-cream"
             }`}
           >
             <span className="relative block h-4 w-5">
@@ -139,7 +139,7 @@ export function Nav() {
             <a
               href={`tel:${site.phone.orderTel}`}
               onClick={() => setOpen(false)}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-ember px-6 py-4 text-base font-semibold text-cream-soft"
+              className="flex w-full items-center justify-center gap-2 rounded-full bg-ember px-6 py-4 text-base font-semibold text-carbone"
             >
               <PhoneIcon className="h-5 w-5" />
               Commander · {site.phone.orderDisplay}

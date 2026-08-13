@@ -4,9 +4,9 @@ export function PhotoSection() {
   return (
     <section className="relative bg-carbone">
       <Photo
-        src="/images/photo-editorial.jpg"
-        alt="Gros plan sur une pizza Caprera dorée, garnie à la main"
-        position="center 50%"
+        src="/images/galerie-10.webp"
+        alt="Pizza en cuisson dans le four à pain, croûte dorée"
+        position="center 55%"
         className="h-[70vh] min-h-[420px] w-full sm:h-[80vh]"
       >
         {/* readable gradient for the overlaid type */}

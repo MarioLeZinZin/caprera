@@ -2,32 +2,32 @@
 
 /* ============================================================
    CAPRERA PIZZA — design tokens
-   Warm, artisanal, wood-fired. Paper + oven-charcoal, terracotta
-   ember as the single hero accent, basil & wheat as rare details.
+   Chic gastronomique : « nuit & or ». Noir profond élégant, texte ivoire,
+   OR fin comme accent unique, filets dorés. Dominante sombre.
    ============================================================ */
 @theme {
-  /* Surfaces */
-  --color-cream: #f4ead6;
-  --color-cream-soft: #faf3e6;
-  --color-paper: #f9f1e2;
-  --color-carbone: #17100b; /* warm near-black, the inside of the oven */
-  --color-carbone-soft: #231913;
+  /* Surfaces (nuit) */
+  --color-cream: #ece3cf; /* ivoire — texte & détails clairs sur la nuit */
+  --color-cream-soft: #f5eeda;
+  --color-paper: #f2ead7;
+  --color-carbone: #121110; /* nuit — noir profond, chaleur discrète */
+  --color-carbone-soft: #1b1814; /* panneau sombre surélevé */
 
-  /* Accents */
-  --color-ember: #d7541d; /* fire + tomate cuite — primary accent */
-  --color-ember-deep: #b23c12;
-  --color-tomato: #bf3225;
-  --color-basil: #3d5a34; /* used sparingly */
-  --color-wheat: #c89a44; /* fine gold detail lines */
+  /* Accents (or) */
+  --color-ember: #c8a24d; /* OR / laiton — accent principal */
+  --color-ember-deep: #a5813a; /* or profond (survol) */
+  --color-tomato: #b7863f; /* (rare) */
+  --color-basil: #6f7d5a; /* olive discrète — pastille « ouvert » */
+  --color-wheat: #d8c08a; /* or pâle — filets fins */
 
-  /* Ink on paper */
+  /* Encre (sections claires rares) */
   --color-ink: #241a12;
   --color-muted: #6f5c48;
   --color-hairline: #d8c6a6;
 
-  /* Ink on dark */
-  --color-cream-muted: #c9b79c;
-  --color-hairline-dark: #3a2c20;
+  /* Sur nuit */
+  --color-cream-muted: #b0a488; /* ivoire atténué — texte secondaire */
+  --color-hairline-dark: #2b2620; /* filet discret sur la nuit */
 
   /* Type */
   --font-display: var(--font-fraunces);
@@ -44,8 +44,8 @@ html {
 }
 
 body {
-  background: var(--color-cream);
-  color: var(--color-ink);
+  background: var(--color-carbone);
+  color: var(--color-cream);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   font-synthesis-weight: none;
   text-rendering: optimizeLegibility;
@@ -54,7 +54,7 @@ body {
 
 ::selection {
   background: var(--color-ember);
-  color: var(--color-cream-soft);
+  color: var(--color-carbone);
 }
 
 :focus-visible {
@@ -78,11 +78,13 @@ body {
   }
 }
 
-/* ---------- Display type ---------- */
+/* ---------- Display type ----------
+   Poids allégé (500) pour une allure éditoriale/chic à grande taille. */
 .font-display {
   font-family: var(--font-display), Georgia, "Times New Roman", serif;
   font-optical-sizing: auto;
-  letter-spacing: -0.015em;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   line-height: 0.98;
 }
 
@@ -108,7 +110,7 @@ body {
   inset: 0;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.4;
+  opacity: 0.22;
   mix-blend-mode: soft-light;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
@@ -140,8 +142,8 @@ body {
 /* ---------- Menu price leader (dotted line between name & price) ---------- */
 .leader {
   flex: 1;
-  margin: 0 0.6rem 0.28rem 0.6rem;
-  border-bottom: 1.5px dotted var(--color-hairline);
+  margin: 0 0.6rem 0.3rem 0.6rem;
+  border-bottom: 1px dotted color-mix(in srgb, var(--color-wheat) 55%, transparent);
   min-width: 1.5rem;
 }
 
@@ -177,9 +179,9 @@ body {
   }
 }
 
-/* ---------- Soft ember glow (hero / dark sections) ---------- */
+/* ---------- Soft gold glow (hero / dark sections) — discret, chic ---------- */
 .ember-glow {
   background:
-    radial-gradient(60% 55% at 72% 18%, rgba(215, 84, 29, 0.28), transparent 60%),
-    radial-gradient(45% 45% at 15% 85%, rgba(191, 50, 37, 0.18), transparent 60%);
+    radial-gradient(60% 55% at 72% 18%, rgba(200, 162, 77, 0.16), transparent 62%),
+    radial-gradient(48% 48% at 12% 88%, rgba(200, 162, 77, 0.08), transparent 62%);
 }

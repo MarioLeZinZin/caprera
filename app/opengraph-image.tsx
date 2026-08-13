@@ -20,7 +20,7 @@ export default function OgImage() {
           justifyContent: "space-between",
           padding: "80px",
           background:
-            "radial-gradient(120% 100% at 75% 15%, #3a2213 0%, #241812 45%, #17100b 100%)",
+            "radial-gradient(120% 100% at 75% 15%, #2a2417 0%, #191712 45%, #121110 100%)",
           color: "#f4ead6",
           fontFamily: "Georgia, serif",
         }}
@@ -31,7 +31,7 @@ export default function OgImage() {
             fontSize: 26,
             letterSpacing: 8,
             textTransform: "uppercase",
-            color: "#d7541d",
+            color: "#c8a24d",
             fontFamily: "Helvetica, sans-serif",
           }}
         >
@@ -40,7 +40,7 @@ export default function OgImage() {
 
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 118, lineHeight: 1, fontWeight: 600 }}>
-            Caprera<span style={{ color: "#d7541d" }}>.</span> Pizza
+            Caprera<span style={{ color: "#c8a24d" }}>.</span> Pizza
           </div>
           <div style={{ display: "flex", marginTop: 24, fontSize: 40, fontStyle: "italic", color: "#c9b79c" }}>
             Plus de goût, plus de plaisir.

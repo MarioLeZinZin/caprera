@@ -29,8 +29,8 @@ function Star({ className = "" }: { className?: string }) {
 
 function PizzaRow({ pizza }: { pizza: Pizza }) {
   return (
-    <li className="border-b border-hairline/50 py-3.5 last:border-0">
-      <h4 className="font-display flex items-center gap-2 text-lg font-semibold leading-tight text-ink">
+    <li className="border-b border-hairline-dark py-3.5 last:border-0">
+      <h4 className="font-display flex items-center gap-2 text-lg font-semibold leading-tight text-cream">
         {pizza.name}
         {pizza.signature && (
           <span title="Signature Caprera">
@@ -38,7 +38,7 @@ function PizzaRow({ pizza }: { pizza: Pizza }) {
           </span>
         )}
       </h4>
-      <p className="mt-1 text-sm leading-relaxed text-muted">{pizza.ingredients}</p>
+      <p className="mt-1 text-sm leading-relaxed text-cream-muted">{pizza.ingredients}</p>
     </li>
   );
 }
@@ -53,9 +53,9 @@ function SimpleList({
   return (
     <ul>
       {items.map((it) => (
-        <li key={it.name} className="border-b border-hairline/50 py-3 last:border-0">
+        <li key={it.name} className="border-b border-hairline-dark py-3 last:border-0">
           <div className="flex items-baseline gap-2">
-            <h4 className="font-display text-base font-semibold text-ink">{it.name}</h4>
+            <h4 className="font-display text-base font-semibold text-cream">{it.name}</h4>
             {price != null && (
               <>
                 <span className="leader" aria-hidden />
@@ -65,7 +65,7 @@ function SimpleList({
               </>
             )}
           </div>
-          <p className="mt-0.5 text-sm leading-relaxed text-muted">{it.ingredients}</p>
+          <p className="mt-0.5 text-sm leading-relaxed text-cream-muted">{it.ingredients}</p>
         </li>
       ))}
     </ul>
@@ -74,21 +74,21 @@ function SimpleList({
 
 export function Carte() {
   return (
-    <section id="carte" className="relative scroll-mt-20 bg-cream py-20 sm:py-28">
+    <section id="carte" className="relative scroll-mt-20 bg-carbone py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         {/* Header */}
         <Reveal className="max-w-2xl">
           <p className="eyebrow flex items-center gap-3 text-ember">
-            <span className="text-muted/70">01</span>
+            <span className="text-cream-muted/70">01</span>
             <span className="h-px w-8 bg-ember" />
             La carte
           </p>
-          <h2 className="font-display mt-5 text-[clamp(2.4rem,6vw,4rem)] font-semibold text-ink">
+          <h2 className="font-display mt-5 text-[clamp(2.4rem,6vw,4rem)] font-semibold text-cream">
             Tout est fait maison,
             <br />
             <span className="italic text-ember">à la main.</span>
           </h2>
-          <p className="mt-5 text-pretty text-lg leading-relaxed text-muted">
+          <p className="mt-5 text-pretty text-lg leading-relaxed text-cream-muted">
             Pizzas base tomate ou crème fraîche, recettes exclusives, roulés gratinés,
             sandwichs au four, salades, pâtes et gratins. Trois tailles, un seul four à pain.
           </p>
@@ -100,10 +100,10 @@ export function Carte() {
             {pizzaSizes.map((s) => (
               <div
                 key={s.key}
-                className="flex items-center gap-2.5 rounded-full border border-hairline bg-cream-soft px-4 py-2"
+                className="flex items-center gap-2.5 rounded-full border border-hairline-dark bg-carbone-soft px-4 py-2"
               >
-                <span className="font-display text-base font-semibold text-ink">{s.label}</span>
-                <span className="text-xs uppercase tracking-wider text-muted">{s.diameter}</span>
+                <span className="font-display text-base font-semibold text-cream">{s.label}</span>
+                <span className="text-xs uppercase tracking-wider text-cream-muted">{s.diameter}</span>
               </div>
             ))}
           </div>
@@ -113,18 +113,18 @@ export function Carte() {
         <div className="mt-14 space-y-16">
           {pizzaBases.map((base) => (
             <Reveal key={base.id}>
-              <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4 border-b-2 border-ink/10 pb-5">
+              <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4 border-b-2 border-cream/12 pb-5">
                 <div>
-                  <h3 className="font-display text-2xl font-semibold text-ink sm:text-3xl">
+                  <h3 className="font-display text-2xl font-semibold text-cream sm:text-3xl">
                     {base.title}
                   </h3>
-                  <p className="mt-1 text-sm text-muted">{base.kicker}</p>
+                  <p className="mt-1 text-sm text-cream-muted">{base.kicker}</p>
                 </div>
                 <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-sm">
                   {pizzaSizes.map((s) => (
-                    <span key={s.key} className="text-muted">
+                    <span key={s.key} className="text-cream-muted">
                       {s.label}{" "}
-                      <span className="font-display font-semibold text-ink">
+                      <span className="font-display font-semibold text-cream">
                         dès {euro(base.from[s.key])}
                       </span>
                     </span>
@@ -141,13 +141,13 @@ export function Carte() {
           ))}
         </div>
 
-        <p className="mt-6 flex items-center gap-2 text-sm text-muted">
+        <p className="mt-6 flex items-center gap-2 text-sm text-cream-muted">
           <Star className="h-3.5 w-3.5 text-ember" /> Nos signatures — les plus commandées.
         </p>
 
         {/* Formules band */}
         <Reveal className="mt-20">
-          <div className="grain relative overflow-hidden rounded-[1.75rem] bg-carbone px-6 py-10 text-cream sm:px-10 sm:py-12">
+          <div className="grain relative overflow-hidden rounded-[1.75rem] bg-carbone-soft px-6 py-10 text-cream ring-1 ring-wheat/15 sm:px-10 sm:py-12">
             <div className="ember-glow pointer-events-none absolute inset-0 opacity-80" aria-hidden />
             <div className="relative grid gap-10 lg:grid-cols-[1.3fr_1fr]">
               {/* Menu Midi */}
@@ -159,7 +159,7 @@ export function Carte() {
                       Menu Midi
                     </h3>
                   </div>
-                  <span className="font-display shrink-0 rounded-full bg-ember px-4 py-1.5 text-lg font-semibold text-cream-soft">
+                  <span className="font-display shrink-0 rounded-full bg-ember px-4 py-1.5 text-lg font-semibold text-carbone">
                     {euro(menuMidi.price)}
                   </span>
                 </div>
@@ -199,7 +199,7 @@ export function Carte() {
                     <span className="font-display block text-lg font-semibold">
                       Composez votre commande
                     </span>
-                    <span className="text-sm text-muted">Sur place · à emporter · livraison</span>
+                    <span className="text-sm text-carbone/60">Sur place · à emporter · livraison</span>
                   </span>
                   <span className="font-display text-lg font-semibold text-ember">
                     {site.phone.orderDisplay}
@@ -264,7 +264,7 @@ export function Carte() {
           </Reveal>
         </div>
 
-        <p className="mt-14 max-w-2xl text-sm leading-relaxed text-muted">
+        <p className="mt-14 max-w-2xl text-sm leading-relaxed text-cream-muted">
           Ingrédients personnalisables. Certains prix peuvent varier selon la taille et le mode
           (sur place, à emporter ou en livraison). Pour la carte complète et le détail des prix,
           appelez-nous — on prend le temps.
@@ -286,17 +286,17 @@ function MenuHeader({
   extra?: string;
 }) {
   return (
-    <div className="mb-3 flex flex-wrap items-end justify-between gap-x-4 gap-y-2 border-b-2 border-ink/10 pb-4">
+    <div className="mb-3 flex flex-wrap items-end justify-between gap-x-4 gap-y-2 border-b-2 border-cream/12 pb-4">
       <div>
-        <h3 className="font-display text-2xl font-semibold text-ink">{title}</h3>
-        {note && <p className="mt-1 text-sm text-muted">{note}</p>}
+        <h3 className="font-display text-2xl font-semibold text-cream">{title}</h3>
+        {note && <p className="mt-1 text-sm text-cream-muted">{note}</p>}
       </div>
       {price != null && (
         <div className="text-right">
-          <span className="font-display rounded-full bg-ember px-3.5 py-1 text-base font-semibold text-cream-soft">
+          <span className="font-display rounded-full bg-ember px-3.5 py-1 text-base font-semibold text-carbone">
             {euro(price)}
           </span>
-          {extra && <p className="mt-1.5 text-xs text-muted">{extra}</p>}
+          {extra && <p className="mt-1.5 text-xs text-cream-muted">{extra}</p>}
         </div>
       )}
     </div>

@@ -6,14 +6,14 @@ export function Commande() {
   return (
     <section
       id="commander"
-      className="grain relative isolate scroll-mt-20 overflow-hidden bg-ember-deep py-24 text-cream-soft sm:py-32"
+      className="grain relative isolate scroll-mt-20 overflow-hidden bg-carbone py-24 text-cream sm:py-32"
     >
       <div
-        className="pointer-events-none absolute inset-0 opacity-90"
+        className="pointer-events-none absolute inset-0"
         aria-hidden
         style={{
           background:
-            "radial-gradient(80% 80% at 50% -10%, rgba(215,84,29,0.9), rgba(178,60,18,0.2) 55%, rgba(23,16,11,0.75) 100%)",
+            "radial-gradient(75% 70% at 50% -5%, rgba(200,162,77,0.20), transparent 60%)",
         }}
       />
       <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8">
@@ -27,7 +27,7 @@ export function Commande() {
 
           <a
             href={`tel:${site.phone.orderTel}`}
-            className="font-display mt-10 inline-block text-[clamp(2.6rem,10vw,5rem)] font-semibold tracking-tight text-cream-soft underline decoration-cream-soft/30 decoration-2 underline-offset-8 transition-colors hover:decoration-cream-soft"
+            className="font-display mt-10 inline-block text-[clamp(2.6rem,10vw,5rem)] tracking-tight text-ember underline decoration-ember/30 decoration-1 underline-offset-8 transition-colors hover:decoration-ember"
             aria-label={`Appeler pour commander au ${site.phone.orderDisplay}`}
           >
             {site.phone.orderDisplay}
@@ -36,7 +36,7 @@ export function Commande() {
           <div className="mt-10 flex flex-col items-center gap-4">
             <a
               href={`tel:${site.phone.orderTel}`}
-              className="inline-flex items-center gap-2.5 rounded-full bg-carbone px-8 py-4 text-base font-semibold text-cream shadow-xl transition-transform duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center gap-2.5 rounded-full bg-ember px-8 py-4 text-base font-semibold text-carbone shadow-xl shadow-ember/20 transition-transform duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
             >
               <PhoneIcon className="h-5 w-5" />
               Commander par téléphone

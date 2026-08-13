@@ -34,11 +34,11 @@ export function Hero() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href={`tel:${site.phone.orderTel}`}
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-ember px-7 py-4 text-base font-semibold text-cream-soft shadow-lg shadow-ember/20 transition-all duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-ember px-7 py-4 text-base font-semibold text-carbone shadow-lg shadow-ember/20 transition-all duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
             >
               <PhoneIcon className="h-5 w-5" />
               Commander
-              <span className="text-cream-soft/70">· {site.phone.orderDisplay}</span>
+              <span className="text-carbone/70">· {site.phone.orderDisplay}</span>
             </a>
             <a
               href="#carte"

@@ -33,9 +33,9 @@ export function Hours() {
 
   return (
     <div>
-      <div className="flex items-center justify-between gap-3 border-b border-hairline pb-4">
-        <h3 className="font-display text-xl font-semibold text-ink">Horaires</h3>
-        <OpenStatus />
+      <div className="flex items-center justify-between gap-3 border-b border-hairline-dark pb-4">
+        <h3 className="font-display text-xl font-semibold text-cream">Horaires</h3>
+        <OpenStatus dark />
       </div>
 
       <dl className="mt-1">
@@ -46,20 +46,20 @@ export function Hours() {
           return (
             <div
               key={block.label}
-              className={`flex items-start justify-between gap-4 border-b border-hairline/50 py-4 last:border-0 ${
+              className={`flex items-start justify-between gap-4 border-b border-hairline-dark/50 py-4 last:border-0 ${
                 isToday ? "-mx-3 rounded-lg bg-ember/8 px-3" : ""
               }`}
             >
               <dt className="min-w-0">
                 <span
                   className={`font-medium ${
-                    block.closed ? "text-muted" : "text-ink"
+                    block.closed ? "text-cream-muted" : "text-cream"
                   }`}
                 >
                   {block.label}
                 </span>
                 {isToday && (
-                  <span className="ml-2 inline-block whitespace-nowrap rounded-full bg-ember px-2 py-0.5 align-middle text-[0.62rem] font-semibold uppercase tracking-wide text-cream-soft">
+                  <span className="ml-2 inline-block whitespace-nowrap rounded-full bg-ember px-2 py-0.5 align-middle text-[0.62rem] font-semibold uppercase tracking-wide text-carbone">
                     Aujourd&apos;hui
                   </span>
                 )}
@@ -69,7 +69,7 @@ export function Hours() {
                   <div
                     key={line}
                     className={`font-display whitespace-nowrap text-base ${
-                      block.closed ? "text-muted" : "font-semibold text-ink"
+                      block.closed ? "text-cream-muted" : "font-semibold text-cream"
                     }`}
                   >
                     {line}

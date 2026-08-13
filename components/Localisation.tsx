@@ -4,15 +4,15 @@ import { Hours } from "./Hours";
 
 export function Localisation() {
   return (
-    <section id="nous-trouver" className="scroll-mt-20 bg-cream py-20 sm:py-28">
+    <section id="nous-trouver" className="scroll-mt-20 bg-carbone py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="max-w-2xl">
           <p className="eyebrow flex items-center gap-3 text-ember">
-            <span className="text-muted/70">03</span>
+            <span className="text-cream-muted/70">03</span>
             <span className="h-px w-8 bg-ember" />
             Nous trouver
           </p>
-          <h2 className="font-display mt-5 text-[clamp(2.4rem,6vw,4rem)] font-semibold text-ink">
+          <h2 className="font-display mt-5 text-[clamp(2.4rem,6vw,4rem)] font-semibold text-cream">
             Passez nous voir.
           </h2>
         </Reveal>
@@ -20,7 +20,7 @@ export function Localisation() {
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
           {/* Address + directions */}
           <Reveal className="flex">
-            <div className="grain relative flex w-full flex-col overflow-hidden rounded-[1.5rem] bg-carbone p-8 text-cream sm:p-10">
+            <div className="grain relative flex w-full flex-col overflow-hidden rounded-[1.5rem] bg-carbone-soft p-8 text-cream ring-1 ring-wheat/12 sm:p-10">
               <div className="ember-glow pointer-events-none absolute inset-0 opacity-60" aria-hidden />
               <div className="relative flex flex-1 flex-col">
                 <p className="eyebrow text-ember">Adresse</p>
@@ -41,7 +41,7 @@ export function Localisation() {
                     href={site.directionsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-ember px-6 py-3.5 text-sm font-semibold text-cream-soft transition-colors hover:bg-ember-deep"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-ember px-6 py-3.5 text-sm font-semibold text-carbone transition-colors hover:bg-ember-deep"
                   >
                     <PinIcon className="h-4 w-4" />
                     Itinéraire
@@ -59,9 +59,9 @@ export function Localisation() {
 
           {/* Hours */}
           <Reveal className="flex" delay={100}>
-            <div className="flex w-full flex-col rounded-[1.5rem] border border-hairline bg-cream-soft p-8 sm:p-10">
+            <div className="flex w-full flex-col rounded-[1.5rem] border border-hairline-dark bg-carbone-soft p-8 sm:p-10">
               <Hours />
-              <p className="mt-6 text-sm text-muted">
+              <p className="mt-6 text-sm text-cream-muted">
                 Commandes et livraison aux mêmes horaires. Fermé le lundi.
               </p>
             </div>

@@ -1,6 +1,7 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Carte } from "@/components/Carte";
+import { Galerie } from "@/components/Galerie";
 import { SavoirFaire } from "@/components/SavoirFaire";
 import { PhotoSection } from "@/components/PhotoSection";
 import { Localisation } from "@/components/Localisation";
@@ -14,6 +15,7 @@ export default function Home() {
       <main>
         <Hero />
         <Carte />
+        <Galerie />
         <SavoirFaire />
         <PhotoSection />
         <Localisation />

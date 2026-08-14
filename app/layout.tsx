@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { RestaurantJsonLd } from "@/components/JsonLd";
+import { SmoothScroll } from "@/components/SmoothScroll";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#17100b",
+  themeColor: "#eaf1fa",
   colorScheme: "light",
 };
 
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${fraunces.variable} ${instrument.variable} antialiased`}>
       <body className="min-h-dvh">
+        <SmoothScroll />
         {/* Without JS the scroll-reveal elements never get their observer, so
             force them visible — the page must show all content without JS. */}
         <noscript>

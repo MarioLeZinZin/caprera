@@ -64,6 +64,7 @@ export function Hero() {
             src="/images/hero.jpg"
             alt="Une pizza Caprera tout juste sortie du four, devant la pizzeria à Saint-Martin-sur-le-Pré"
             priority
+            parallax
             position="center 45%"
             className="aspect-[4/5] w-full rounded-[1.75rem] shadow-2xl shadow-black/40 ring-1 ring-cream/10 sm:aspect-[5/6] lg:aspect-[4/5]"
           />
@@ -80,7 +81,7 @@ export function Hero() {
 
       {/* bottom fade into the cream page */}
       <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-cream"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-carbone"
         aria-hidden
       />
     </section>

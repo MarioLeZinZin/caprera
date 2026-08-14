@@ -13,7 +13,7 @@ export function Commande() {
         aria-hidden
         style={{
           background:
-            "radial-gradient(75% 70% at 50% -5%, rgba(200,162,77,0.20), transparent 60%)",
+            "radial-gradient(75% 70% at 50% -5%, rgba(47,111,178,0.16), transparent 60%)",
         }}
       />
       <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8">

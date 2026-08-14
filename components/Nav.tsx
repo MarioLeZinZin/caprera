@@ -31,89 +31,93 @@ export function Nav() {
   const onDark = !scrolled && !open;
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
-        scrolled
-          ? "border-b border-hairline-dark/70 bg-carbone/90 backdrop-blur-md"
-          : "border-b border-transparent"
-      }`}
-    >
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 sm:px-8">
-        {/* Wordmark */}
-        <a
-          href="#top"
-          onClick={() => setOpen(false)}
-          className={`font-display text-xl font-semibold tracking-tight transition-colors ${
-            onDark ? "text-cream" : "text-cream"
-          }`}
-          aria-label="Caprera Pizza — accueil"
-        >
-          Caprera<span className="text-ember">.</span>
-        </a>
-
-        {/* Desktop links */}
-        <div className="hidden items-center gap-9 md:flex">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className={`group relative text-sm font-medium transition-colors ${
-                onDark ? "text-cream/85 hover:text-cream" : "text-cream/70 hover:text-cream"
-              }`}
-            >
-              {l.label}
-              <span className="absolute -bottom-1.5 left-0 h-px w-0 bg-ember transition-all duration-300 group-hover:w-full" />
-            </a>
-          ))}
+    <>
+      <header
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
+          scrolled
+            ? "border-b border-hairline-dark/70 bg-carbone/90 backdrop-blur-md"
+            : "border-b border-transparent"
+        }`}
+      >
+        <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 sm:px-8">
+          {/* Wordmark */}
           <a
-            href={`tel:${site.phone.orderTel}`}
-            className="inline-flex items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-carbone shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
-          >
-            <PhoneIcon className="h-4 w-4" />
-            Commander
-          </a>
-        </div>
-
-        {/* Mobile: phone + burger */}
-        <div className="flex items-center gap-2 md:hidden">
-          <a
-            href={`tel:${site.phone.orderTel}`}
-            className="inline-flex items-center gap-1.5 rounded-full bg-ember px-4 py-2 text-sm font-semibold text-carbone"
-          >
-            <PhoneIcon className="h-4 w-4" />
-            Commander
-          </a>
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
-            aria-expanded={open}
-            className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors ${
+            href="#top"
+            onClick={() => setOpen(false)}
+            className={`font-display text-xl font-semibold tracking-tight transition-colors ${
               onDark ? "text-cream" : "text-cream"
             }`}
+            aria-label="Caprera Pizza, accueil"
           >
-            <span className="relative block h-4 w-5">
-              <span
-                className={`absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${
-                  open ? "top-1.5 rotate-45" : "top-0"
-                }`}
-              />
-              <span
-                className={`absolute left-0 top-1.5 block h-0.5 w-5 bg-current transition-all duration-300 ${
-                  open ? "opacity-0" : "opacity-100"
-                }`}
-              />
-              <span
-                className={`absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${
-                  open ? "top-1.5 -rotate-45" : "top-3"
-                }`}
-              />
-            </span>
-          </button>
-        </div>
-      </nav>
+            Caprera<span className="text-ember">.</span>
+          </a>
 
-      {/* Mobile full-screen menu */}
+          {/* Desktop links */}
+          <div className="hidden items-center gap-9 md:flex">
+            {links.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                className={`group relative text-sm font-medium transition-colors ${
+                  onDark ? "text-cream/85 hover:text-cream" : "text-cream/70 hover:text-cream"
+                }`}
+              >
+                {l.label}
+                <span className="absolute -bottom-1.5 left-0 h-px w-0 bg-ember transition-all duration-300 group-hover:w-full" />
+              </a>
+            ))}
+            <a
+              href={`tel:${site.phone.orderTel}`}
+              className="inline-flex items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-semibold text-carbone shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:bg-ember-deep"
+            >
+              <PhoneIcon className="h-4 w-4" />
+              Commander
+            </a>
+          </div>
+
+          {/* Mobile: phone + burger */}
+          <div className="flex items-center gap-2 md:hidden">
+            <a
+              href={`tel:${site.phone.orderTel}`}
+              className="inline-flex items-center gap-1.5 rounded-full bg-ember px-4 py-2 text-sm font-semibold text-carbone"
+            >
+              <PhoneIcon className="h-4 w-4" />
+              Commander
+            </a>
+            <button
+              type="button"
+              onClick={() => setOpen((v) => !v)}
+              aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+              aria-expanded={open}
+              className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors ${
+                onDark ? "text-cream" : "text-cream"
+              }`}
+            >
+              <span className="relative block h-4 w-5">
+                <span
+                  className={`absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${
+                    open ? "top-1.5 rotate-45" : "top-0"
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 top-1.5 block h-0.5 w-5 bg-current transition-all duration-300 ${
+                    open ? "opacity-0" : "opacity-100"
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 block h-0.5 w-5 bg-current transition-all duration-300 ${
+                    open ? "top-1.5 -rotate-45" : "top-3"
+                  }`}
+                />
+              </span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      {/* Mobile full-screen menu — sibling of <header> (hors du header) : un
+          ancêtre avec backdrop-filter créerait un containing block qui
+          réduirait cet overlay `fixed` à la boîte du header une fois scrollé. */}
       <div
         className={`fixed inset-0 top-0 z-40 flex flex-col bg-carbone px-6 pb-10 pt-24 transition-all duration-500 md:hidden ${
           open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
@@ -148,7 +152,7 @@ export function Nav() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }
 

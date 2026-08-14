@@ -50,23 +50,23 @@ export const site = {
  */
 export const hours = [
   {
-    label: "Mardi — Jeudi",
+    label: "Mardi au jeudi",
     days: ["Tuesday", "Wednesday", "Thursday"],
     slots: [
       ["11:00", "14:00"],
       ["18:00", "22:30"],
     ],
-    display: ["11h — 14h", "18h — 22h30"],
+    display: ["11h à 14h", "18h à 22h30"],
     closed: false,
   },
   {
-    label: "Vendredi — Dimanche",
+    label: "Vendredi au dimanche",
     days: ["Friday", "Saturday", "Sunday"],
     slots: [
       ["11:00", "14:00"],
       ["18:00", "23:00"],
     ],
-    display: ["11h — 14h", "18h — 23h"],
+    display: ["11h à 14h", "18h à 23h"],
     closed: false,
   },
   {

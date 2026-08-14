@@ -23,7 +23,7 @@ export default function Home() {
               <span className="italic text-ember">du four à pain.</span>
             </>
           }
-          body="Une pâte pétrie chaque matin, étalée et garnie à la main, puis saisie au feu vif du four à pain. La croûte gonfle, dore, croustille — le goût suit."
+          body="Une pâte pétrie chaque matin, étalée et garnie à la main, puis saisie au feu vif du four à pain. La croûte gonfle, dore, croustille, le goût suit."
           cta={{ href: "#carte", label: "Voir la carte" }}
           src="/images/galerie-06.webp"
           alt="Pizza en cuisson dans le four à pain, croûte dorée"

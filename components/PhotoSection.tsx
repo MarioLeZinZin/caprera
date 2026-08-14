@@ -23,7 +23,7 @@ export function PhotoSection() {
               <span className="italic text-ember">plus de plaisir.</span>
             </p>
             <p className="mt-5 max-w-md text-pretty text-base leading-relaxed text-cream-muted">
-              Une pizza généreuse, à partager — devant la pizzeria, à
+              Une pizza généreuse, à partager, devant la pizzeria, à
               Saint-Martin-sur-le-Pré.
             </p>
           </div>

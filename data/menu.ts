@@ -31,7 +31,7 @@ export const pizzaBases: PizzaBase[] = [
       { name: "Napolitaine", ingredients: "Tomate, mozzarella, anchois, câpres, olives" },
       { name: "Reine", ingredients: "Tomate, mozzarella, jambon, champignons", signature: true },
       { name: "Campione", ingredients: "Tomate, mozzarella, bœuf haché, champignons, œuf" },
-      { name: "Calzone", ingredients: "Chausson — tomate, mozzarella ou bœuf haché, œuf" },
+      { name: "Calzone", ingredients: "Chausson : tomate, mozzarella ou bœuf haché, œuf" },
       { name: "Al Thono", ingredients: "Tomate, mozzarella, thon, poivrons, oignons, olives, œuf" },
       { name: "Calabraise", ingredients: "Tomate, mozzarella, chorizo, poivrons, oignons, olives, œuf" },
       { name: "Andrellini", ingredients: "Tomate, mozzarella, jambon, chèvre, poivrons, oignons, persillade" },

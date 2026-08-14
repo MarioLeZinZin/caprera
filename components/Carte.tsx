@@ -247,7 +247,7 @@ export function Carte() {
               </div>
 
               <p className="mt-8 flex items-center gap-2 text-sm text-cream-muted">
-                <Star className="h-3.5 w-3.5 text-ember" /> Nos signatures — les plus commandées.
+                <Star className="h-3.5 w-3.5 text-ember" /> Nos signatures, les plus commandées.
               </p>
             </div>
           )}

@@ -76,7 +76,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-hairline-dark pt-6 text-xs text-cream-muted/70 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Caprera Pizza — Tous droits réservés.</p>
+          <p>© {new Date().getFullYear()} Caprera Pizza. Tous droits réservés.</p>
           <p>Sur place · à emporter · livraison jusqu&apos;à 20 km.</p>
         </div>
       </div>

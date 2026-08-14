@@ -24,7 +24,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Caprera Pizza — Pizzeria artisanale à Saint-Martin-sur-le-Pré",
+    default: "Caprera Pizza · Pizzeria artisanale à Saint-Martin-sur-le-Pré",
     template: "%s · Caprera Pizza",
   },
   description,
@@ -46,12 +46,12 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE_URL,
     siteName: "Caprera Pizza",
-    title: "Caprera Pizza — Pizzeria artisanale à Saint-Martin-sur-le-Pré",
+    title: "Caprera Pizza · Pizzeria artisanale à Saint-Martin-sur-le-Pré",
     description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Caprera Pizza — Pizzeria artisanale",
+    title: "Caprera Pizza · Pizzeria artisanale",
     description,
   },
   robots: {
